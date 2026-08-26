@@ -1,0 +1,22 @@
+# Environment variables
+.env
+
+# Python
+.venv*/
+__pycache__/
+*.pyc
+*.pyo
+
+# Django
+db.sqlite3
+*.log
+
+# Node / frontend
+node_modules/
+.next/
+
+# PyCharm
+.idea/
+
+# OS
+.DS_Store
